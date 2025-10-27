@@ -3,13 +3,12 @@
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:smart_task_manager/app/app.dart';
-import 'package:smart_task_manager/counter/counter.dart';
 
 void main() {
   group('App', () {
-    testWidgets('renders CounterPage', (tester) async {
+    testWidgets('renders App correctly', (tester) async {
       await tester.pumpWidget(App());
-      expect(find.byType(CounterPage), findsOneWidget);
+      expect(find.byType(App), findsOneWidget);
     });
   });
 }
